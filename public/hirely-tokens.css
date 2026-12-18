@@ -1,0 +1,81 @@
+/* ==========================================================================
+   HIRELY Design System Tokens — High-Density Operational Workbench
+   90% neutral surfaces · 8% electric violet focus · 2% warm bunny personality
+   ========================================================================== */
+
+:root {
+  /* Brand & Interactive */
+  --brand-primary: #5B45F5;        /* Primary CTA, active switch, active progress */
+  --brand-primary-hover: #4732D4;  /* Button hover, links */
+  --brand-primary-active: #3925B5; /* Pressed state */
+  --brand-tint-subtle: #F4F2FF;    /* Active nav item, selected row */
+  --brand-tint-medium: #E6E1FF;    /* Active pills/badges */
+  --brand-border-focus: #9D8FFF;   /* Input focus border */
+  --accent-blush: #FF6B7B;         /* Restrained warm dot/accent only */
+  --accent-blush-soft: #FFF0F2;
+
+  /* Neutral Surfaces (Keep 90% of UI here) */
+  --bg-canvas: #F8F8FB;            /* App shell background */
+  --bg-sidebar: #F3F4F8;           /* Left navigation sidebar */
+  --bg-surface: #FFFFFF;           /* Tables, inputs, panels, modals */
+  --bg-surface-subtle: #F9FAFC;    /* Table headers, subtle hover rows */
+  --bg-console: #15142E;           /* Activity console ink terminal surface */
+  --bg-console-bar: #1D1B3B;       /* Activity console header bar */
+
+  /* Typography & Hairline Borders */
+  --text-primary: #15142E;         /* Deep midnight ink (matches mascot outline) */
+  --text-secondary: #4B4E68;       /* Body copy, metadata */
+  --text-muted: #6E728E;           /* Placeholders, timestamps, table headers (on #FFF) */
+  --text-muted-rail: #5B5E78;      /* Accessible >= 4.8:1 muted copy on #F3F4F8 / #F8F8FB */
+  --text-disabled: #A1A5BC;
+  --text-inverse: #FFFFFF;
+  --text-console: #F3F4F8;
+  --text-console-muted: #A9ADC6;
+
+  --border-subtle: #E8EAF0;        /* Row dividers, hairlines */
+  --border-default: #D7DBE6;       /* Inputs, secondary buttons, panels */
+  --border-strong: #B8BECD;        /* Input hover */
+  --border-console: #2B2A4D;
+
+  /* Semantic & Automation Statuses */
+  --status-success-text: #11694D;
+  --status-success-bg: #ECFDF5;
+  --status-success-border: #A7F3D0;
+
+  --status-running-text: #4732D4;
+  --status-running-bg: #F4F2FF;
+  --status-running-border: #D8D0FF;
+
+  --status-warning-text: #9A4D09;
+  --status-warning-bg: #FFFBEB;
+  --status-warning-border: #FDE68A;
+
+  --status-error-text: #B91C1C;
+  --status-error-bg: #FEF2F2;
+  --status-error-border: #FECACA;
+
+  --status-info-text: #1D4ED8;
+  --status-info-bg: #EFF6FF;
+  --status-info-border: #BFDBFE;
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Radius & Elevation */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-pill: 9999px;
+
+  --shadow-xs: 0 1px 2px rgba(21, 20, 46, 0.04);
+  --shadow-sm: 0 2px 6px rgba(21, 20, 46, 0.06), 0 1px 2px rgba(21, 20, 46, 0.04);
+  --shadow-md: 0 8px 24px rgba(21, 20, 46, 0.08), 0 2px 6px rgba(21, 20, 46, 0.04);
+  --focus-ring: 0 0 0 3px rgba(91, 69, 245, 0.18);
+
+  /* Layout Dimensions */
+  --header-height: 54px;
+  --rail-width: 312px;
+  --ease-hirely: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
